@@ -1,0 +1,6 @@
+﻿id,detección,error_recon,huesos,mov_esperado,jitter↓,amplitud,pies,tiempo
+bend_01,✔,✔,✘,✔,✔,✔,✘,✔
+jump_01,✘,✔,✘,✔,✔,✘,✘,✔
+turn_01,✔,✔,✔,✔,✔,✔,✘,✔
+walk_01,✘,✔,✔,✔,✔,✔,✘,✔
+wave_01,✔,✔,✔,✔,✔,✔,✔,✔

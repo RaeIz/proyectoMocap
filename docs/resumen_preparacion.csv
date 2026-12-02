@@ -1,0 +1,6 @@
+﻿id,modelo,frames,detectados,tasa_deteccion_pct,racha_max_sin_deteccion,t_extraccion_s,ms_por_frame,fps_proceso,pct_interpolado,pct_nan_residual,estado
+bend_01,full,251.0,251.0,100.0,0.0,7.49,29.8,33.5,0.02,4.12,OK
+jump_01,full,189.0,122.0,64.6,53.0,5.3,28.0,35.7,0.34,42.09,REVISAR
+turn_01,full,342.0,342.0,100.0,0.0,10.79,31.5,31.7,0.0,3.17,OK
+walk_01,full,209.0,149.0,71.3,36.0,6.01,28.8,34.8,0.0,36.38,REVISAR
+wave_01,full,189.0,189.0,100.0,0.0,5.76,30.5,32.8,0.0,0.0,OK

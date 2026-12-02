@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-11-30T00:27:14",
+  "versiones": {
+    "python": "3.13.18",
+    "mediapipe": "1.2.3",
+    "opencv": "5.0.0",
+    "numpy": "2.4.6",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3"
+  },
+  "hardware": {
+    "cpu": "x86_64",
+    "nucleos": 2,
+    "sistema": "Linux-6.6.159+-x86_64-with-glibc2.39"
+  },
+  "modelo": {
+    "variante": "full",
+    "archivo": "pose_landmarker_full.task",
+    "modo": "VIDEO",
+    "min_detection_confidence": 0.5,
+    "min_presence_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "decision_manual": false,
+    "metricas": {
+      "tasa_deteccion_pct": 87.18,
+      "detecc_min_pct": 64.6,
+      "ms_por_frame": 29.72,
+      "fps_proceso": 33.7,
+      "jitter_m_s2": 19.17,
+      "bone_cv_pct": 5.73,
+      "saltos_lr": 3.0,
+      "puntaje": 0.919,
+      "elegible": false
+    }
+  },
+  "filtro": {
+    "nombre": "Savitzky-Golay (15, 3)",
+    "funcion": "savitzky_golay",
+    "parametros": {
+      "w": 15,
+      "p": 3
+    },
+    "tipo": "offline",
+    "decision_manual": false,
+    "metricas": {
+      "tipo": "offline",
+      "jitter_red_pct": 79.06,
+      "rmse_mm": 23.28,
+      "amplitud_pct": 95.36,
+      "bone_cv_pct": 5.59,
+      "cumple_restricciones": true
+    }
+  },
+  "limpieza": {
+    "vis_min": 0.3,
+    "max_gap": 5
+  },
+  "criterios": {
+    "DET_MIN_PCT": 90,
+    "FPS_PROC_MIN": 10,
+    "JITTER_RED_MIN_PCT": 50,
+    "RMSE_MAX_MM": 30,
+    "AMPLITUD_MIN_PCT": 90
+  },
+  "pesos": {
+    "deteccion": 0.35,
+    "jitter": 0.2,
+    "huesos": 0.2,
+    "saltos_lr": 0.1,
+    "tiempo": 0.15
+  },
+  "variantes_comparadas": [
+    "lite",
+    "full",
+    "heavy"
+  ],
+  "videos": [
+    "bend_01",
+    "jump_01",
+    "turn_01",
+    "walk_01",
+    "wave_01"
+  ]
+}

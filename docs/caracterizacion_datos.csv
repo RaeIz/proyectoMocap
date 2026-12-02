@@ -1,0 +1,12 @@
+﻿característica,valor
+Clips,5
+Movimientos (clases),5
+Clips por movimiento,"agacharse: 1, saltar: 1, girar: 1, caminar: 1, saludar: 1"
+Fotogramas totales (originales),2386
+Duración total (s),40.3
+Duración por clip (s),6.4 a 12.0
+Resoluciones,"3840x2160 (4), 1920x1080 (1)"
+fps,58.5 a 59.9
+Sujetos / escenarios,1 / 1
+Cuerpo completo todo el clip,"sí: 3, parcial: 2"
+Partición,no aplica: no se entrena; los 5 clips se usan para evaluar

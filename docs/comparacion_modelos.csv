@@ -1,0 +1,16 @@
+﻿variante,id,movimiento,frames,tasa_deteccion_pct,racha_max_sin_deteccion,ms_por_frame,fps_proceso,jitter_m_s2,bone_cv_pct,saltos_lr
+lite,bend_01,bend,251,100.0,0,38.8,25.8,11.58,6.06,0
+lite,jump_01,jump,189,70.9,22,32.6,30.6,35.05,20.76,1
+lite,turn_01,turn,342,100.0,0,27.1,36.9,17.8,7.7,4
+lite,walk_01,walk,209,65.6,48,29.0,34.4,34.02,7.63,0
+lite,wave_01,wave,189,100.0,0,23.8,42.0,9.74,3.7,0
+full,bend_01,bend,251,100.0,0,29.8,33.5,10.01,5.66,0
+full,jump_01,jump,189,64.6,53,28.0,35.7,31.82,6.94,0
+full,turn_01,turn,342,100.0,0,31.5,31.7,16.85,7.61,3
+full,walk_01,walk,209,71.3,36,28.8,34.8,27.73,5.32,0
+full,wave_01,wave,189,100.0,0,30.5,32.8,9.43,3.12,0
+heavy,bend_01,bend,251,100.0,0,109.1,9.2,10.45,8.25,0
+heavy,jump_01,jump,189,71.4,18,86.3,11.6,38.95,11.78,2
+heavy,turn_01,turn,342,100.0,0,105.4,9.5,19.95,7.56,10
+heavy,walk_01,walk,209,72.2,34,78.6,12.7,30.75,8.06,0
+heavy,wave_01,wave,189,100.0,0,97.7,10.2,8.65,4.72,0

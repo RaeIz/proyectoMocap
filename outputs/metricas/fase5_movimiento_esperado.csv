@@ -1,0 +1,6 @@
+﻿id,movimiento,indicador,logrado
+bend_01,agacharse,inclinación máxima del tronco 98°,True
+jump_01,saltar,rango vertical de la cadera 0.36 m,True
+turn_01,girar,giro acumulado de la cadera 753°,True
+walk_01,caminar,"desplazamiento 2.82 m, 10 cruces de piernas",True
+wave_01,saludar,"muñeca sobre el hombro 68 % del tiempo, 25 cambios de dirección",True

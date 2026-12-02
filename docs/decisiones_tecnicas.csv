@@ -1,0 +1,5 @@
+﻿etapa,elegido,alternativas_evaluadas,criterio,evidencia
+Puntos clave 2D/3D,"MediaPipe Pose, variante full (PoseLandmarker, preentrenado)","lite, heavy","puntaje ponderado (detección, jitter, huesos, saltos izq/der, tiempo); elegibles: detección ≥ 90 %, ≥ 10 fps","detección 87.2 %, 30 ms/fotograma, jitter 19.2 m/s², huesos ±5.7 %, saltos izq/der 3 (docs/comparacion_modelos.csv)"
+Suavizado temporal,"Savitzky-Golay (15, 3)","Media móvil (3), Media móvil (5), Media móvil (9), Savitzky-Golay (7, 2), Savitzky-Golay (11, 2), One Euro (1.0, 0.5), One Euro (1.0, 2.0), One Euro (2.0, 1.0), Butterworth 4 Hz, Butterworth 6 Hz",máxima reducción de jitter con RMSE ≤ 30 mm y amplitud ≥ 90 %,"jitter −79 %, RMSE 23.3 mm, amplitud 95 % (docs/comparacion_filtros.csv)"
+Posiciones → rotaciones,Cálculo por direcciones entre articulaciones (esqueleto simplificado),"Ajuste de modelo SMPL (fuera del alcance), solver IK de Blender",simplicidad y transparencia dentro del plazo,se valida en la Fase 4 / 5
+Exportación y uso,BVH → Blender,FBX,"formato abierto, legible y compatible con Blender",se valida en la Fase 4

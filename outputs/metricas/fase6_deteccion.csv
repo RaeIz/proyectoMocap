@@ -1,0 +1,6 @@
+﻿id,frames,detectados,deteccion_total_pct,sin_det_bordes,sin_det_medio,tramos_sin_det,sin_persona_confirmado,deteccion_efectiva_pct,origen
+bend_01,251,251,100.0,0,0,-,False,100.0,sin fallos
+jump_01,189,122,64.6,67,0,"0-13, 136-188",True,100.0,edición del clip (persona ausente o incompleta)
+turn_01,342,342,100.0,0,0,-,False,100.0,sin fallos
+walk_01,209,149,71.3,60,0,"0-23, 173-208",True,100.0,edición del clip (persona ausente o incompleta)
+wave_01,189,189,100.0,0,0,-,False,100.0,sin fallos

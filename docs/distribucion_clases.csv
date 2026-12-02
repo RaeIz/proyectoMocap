@@ -1,0 +1,6 @@
+﻿movimiento,id,clips,fotogramas,fotogramas_con_persona_detectada,duracion_s,uso
+agacharse,bend_01,1,251,251,8.45,evaluación
+saltar,jump_01,1,189,122,6.36,evaluación
+girar,turn_01,1,342,342,11.69,evaluación
+caminar,walk_01,1,209,149,6.97,evaluación
+saludar,wave_01,1,189,189,6.43,evaluación

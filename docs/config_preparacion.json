@@ -1,0 +1,36 @@
+{
+  "fecha": "2026-12-01T22:15:37",
+  "versiones": {
+    "python": "3.13.18",
+    "mediapipe": "1.2.3",
+    "opencv": "5.0.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "modelo": {
+    "variante": "full",
+    "archivo": "pose_landmarker_full.task",
+    "modo": "VIDEO",
+    "min_detection_confidence": 0.5,
+    "min_presence_confidence": 0.5,
+    "min_tracking_confidence": 0.5,
+    "num_poses": 1
+  },
+  "normalizacion": {
+    "max_short_side": 720,
+    "min_short_side": 480,
+    "max_fps": 30,
+    "trim": {}
+  },
+  "limpieza": {
+    "vis_min": 0.3,
+    "max_gap": 5
+  },
+  "videos": [
+    "bend_01",
+    "jump_01",
+    "turn_01",
+    "walk_01",
+    "wave_01"
+  ]
+}

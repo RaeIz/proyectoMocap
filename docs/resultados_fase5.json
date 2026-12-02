@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-11-30T23:10:55",
+  "modelo": "full",
+  "filtro": {
+    "nombre": "Savitzky-Golay (15, 3)",
+    "funcion": "savitzky_golay",
+    "parametros": {
+      "w": 15,
+      "p": 3
+    },
+    "tipo": "offline",
+    "decision_manual": false,
+    "metricas": {
+      "tipo": "offline",
+      "jitter_red_pct": 79.06,
+      "rmse_mm": 23.28,
+      "amplitud_pct": 95.36,
+      "bone_cv_pct": 5.59,
+      "cumple_restricciones": true
+    }
+  },
+  "umbrales": {
+    "deteccion_min_pct": 90,
+    "error_recon_max_mm": 30,
+    "bone_cv_max_pct": 5,
+    "reduccion_jitter_min_pct": 30,
+    "amplitud_min_pct": 90,
+    "skating_max_cm_s": 15,
+    "ms_por_frame_max": 100
+  },
+  "videos_evaluados": [
+    "bend_01",
+    "jump_01",
+    "turn_01",
+    "walk_01",
+    "wave_01"
+  ],
+  "videos_sin_bvh": [],
+  "promedios": {
+    "deteccion_pct": 87.18,
+    "error_recon_mm": 19.58,
+    "bone_cv_pct": 5.07,
+    "reduccion_jitter_pct": 79.22,
+    "reduccion_jitter_ang_pct": 77.68,
+    "amplitud_conservada_pct": 92.18,
+    "desviacion_filtro_mm": 15.7,
+    "ms_por_frame_total": 34.3,
+    "fps_efectivos": 29.16
+  },
+  "movimiento_esperado": {
+    "bend_01": true,
+    "jump_01": true,
+    "turn_01": true,
+    "walk_01": true,
+    "wave_01": true
+  }
+}

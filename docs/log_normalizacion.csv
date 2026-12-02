@@ -1,0 +1,6 @@
+﻿id,estado,resolucion_original,fps_original,frames_original,resolucion_salida,fps_salida,frames_salida,tamano,submuestreo_fps,recorte_s
+bend_01,OK,3840x2160,59.41,503,1280x720,29.7,251,reducido,1 de cada 2,no
+jump_01,OK,3840x2160,59.44,380,1280x720,29.72,189,reducido,1 de cada 2,no
+turn_01,OK,3840x2160,58.5,701,1280x720,29.25,342,reducido,1 de cada 2,no
+walk_01,OK,1920x1080,59.94,418,1280x720,29.97,209,reducido,1 de cada 2,no
+wave_01,OK,3840x2160,58.82,384,1280x720,29.41,189,reducido,1 de cada 2,no

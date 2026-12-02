@@ -1,0 +1,8 @@
+﻿etapa,aporta,entrada → salida,evidencia
+"1. Detección (MediaPipe Pose, preentrenado)",el modelo,video → 33 puntos 2D y 3D por fotograma,"detección 87.2 % (efectiva 100.0 %), 30 ms/fotograma"
+2. Limpieza e interpolación,el proyecto,puntos con huecos → series continuas,huecos ≤ 5 fotogramas interpolados; visibilidad mínima 0.3
+"3. Filtro temporal (Savitzky-Golay (15, 3))",el proyecto,series con temblor → series suaves,"jitter −79 % (angular −78 %), amplitud 92 %, elegido entre 55 configuraciones"
+4. Esqueleto y rotaciones,el proyecto,33 puntos → 21 articulaciones con rotaciones y huesos rígidos,error de reconstrucción 19.6 mm frente a los puntos que lo originan
+5. Traslación global y BVH,el proyecto,rotaciones → archivo BVH,5 BVH con y sin filtro; movimiento esperado en 5/5 videos
+6. Blender,herramienta externa,BVH → animación de un esqueleto 3D,importación con docs/blender_importar_bvh.py (captura en outputs/previews/blender_*.png)
+Total del pipeline,-,video → BVH,34 ms/fotograma = 29 fps en CPU (Colab)
